@@ -5,12 +5,11 @@ let percobaan = 0;
 let maxPercobaan = 3;
 let berhasil = false;
 // Tulis kode while loop di sini untuk validasi password
-while (percobaan < maxPercobaan && !berhasil) {
-  password = prompt('masukan password!')
-  percobaan++;
-
+while (percobaan < maxPercobaan) {
+  password = prompt('masukan password: ')
   if (password === 'admin123') {
     berhasil = true;
+    break;
   } else {
     console.log('passwoPassword salah. Sisa percobaan: ' + (maxPercobaan - percobaan));
   }
